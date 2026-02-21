@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/retailcenter-app/static/css/main.980602e4.css",
+    "main.js": "/retailcenter-app/static/js/main.1c06187d.js",
+    "index.html": "/retailcenter-app/index.html",
+    "main.980602e4.css.map": "/retailcenter-app/static/css/main.980602e4.css.map",
+    "main.1c06187d.js.map": "/retailcenter-app/static/js/main.1c06187d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.980602e4.css",
+    "static/js/main.1c06187d.js"
+  ]
+}
